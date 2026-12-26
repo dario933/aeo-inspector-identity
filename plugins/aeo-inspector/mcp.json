@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "aeo-places": {
+      "type": "streamable-http",
+      "url": "https://aeo-inspector-places.netlify.app/mcp"
+    }
+  }
+}

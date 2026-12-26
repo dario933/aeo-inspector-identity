@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U.S. place name checker for AI answers | AEO Inspector</title>
+<meta name="description" content="Check a city and state against 32,350 Census places. Find names shared across states before approving an AI answer or a branch booking link.">
+<link rel="canonical" href="https://aeo-inspector-places.netlify.app/"><link rel="stylesheet" href="/site.css"><link rel="icon" href="/aeo.png">
+<script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<header><a class="brand" href="https://aeoinspector.com/"><img alt="" width="32" height="32" src="/aeo.png">AEO Inspector</a><a href="/demo.mp4">Watch the demo ↗</a></header>
+<main>
+<p class="label">US Census Bureau · 2025 Gazetteer</p>
+<h1>Did the answer name <br>the right place?</h1>
+<p class="lead">A booking link can point to the wrong Portland. Check the city and state before you send a client your findings.</p>
+<section aria-label="Check a place">
+<form id="form" autocomplete="off">
+<label for="place">City or place<input required id="place" type="text" maxlength="80" value="Portland" placeholder="Portland"></label>
+<label for="state">State <small>(optional)</small><select id="state"><option value="">All states</option></select></label>
+<button type="submit" id="run" disabled>Check place</button>
+</form>
+<p class="hint">This web form checks names in your browser. Use public place names only.</p>
+<noscript>Enable JavaScript for the local web checker.</noscript>
+<div role="status" aria-live="polite" id="answer"></div>
+<details hidden><summary id="summary">Matching places</summary>
+<table><thead><tr><th scope="col">Census name</th><th scope="col">State</th><th scope="col">Place ID</th></tr></thead><tbody></tbody></table>
+</details></section>
+<article>
+<h2>What to check next</h2><p>Compare the branch’s approved booking path with the actual link in the answer. In our fictional example, the answer says Maine, but the link uses <code>/or/book</code>. The branch confirms that path belongs to Oregon. The correct path is <code>/me/book</code>.</p>
+<p>The <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html">2025 Census Places Gazetteer</a> covers incorporated and census-designated places in all 50 states, DC and Puerto Rico. Postal names and neighborhoods can differ. A place match alone cannot establish business ownership, service coverage or availability.</p>
+<a href="https://aeoinspector.com/for-agencies">Open the agency assessment ↗</a>
+</article>
+</main>
+<footer>© 2026 Orion CMD LLC <a href="/privacy">Privacy</a><a href="https://aeoinspector.com/contact">Support</a><a href="https://github.com/dario933/aeo-inspector-identity">Plugin &amp; source</a></footer>
+</body></html>

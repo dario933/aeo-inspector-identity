@@ -1,0 +1,6 @@
+.netlify/
+node_modules/
+public/.well-known/openai-apps-challenge
+public/demo.mp4
+public/lookup/
+public/aeo.png
