@@ -1,0 +1,55 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aeo-inspector",
+  "version": "1.0.0",
+  "description": "Compare a saved AI answer with business facts and draft a correction brief.",
+  "author": {
+    "name": "Orion CMD LLC",
+    "url": "https://aeoinspector.com"
+  },
+  "homepage": "https://aeoinspector.com/for-agencies",
+  "repository": "https://github.com/dario933/aeo-inspector-identity",
+  "license": "MIT",
+  "keywords": [
+    "local search",
+    "answer engine optimization",
+    "citations",
+    "brand accuracy",
+    "agency"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AEO Inspector",
+        "shortDescription": "Check business facts in AI answers",
+        "longDescription": "Compare a saved AI answer with the business facts and source excerpts you provide. Spot a wrong branch, an unsupported promise or a mismatched booking link. Get a correction brief and a repeatable check for your next client review. This skill does not browse or change listings.",
+        "developerName": "Orion CMD LLC",
+        "category": "Productivity",
+        "capabilities": [
+          "Compare business facts",
+          "Review citations",
+          "Draft corrections"
+        ],
+        "websiteURL": "https://aeoinspector.com/for-agencies",
+        "supportURL": "https://aeoinspector.com/contact",
+        "privacyPolicyURL": "https://github.com/dario933/aeo-inspector-identity/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://aeoinspector.com/terms",
+        "defaultPrompt": [
+          "Show me a fictional example of a wrong branch in an AI answer.",
+          "Check a saved answer against the business facts I provide.",
+          "Prepare a correction brief from these conflicting sources."
+        ],
+        "brandColor": "#1745D1",
+        "composerIcon": "./assets/aeo.png",
+        "logo": "./assets/aeo.png"
+      },
+      "onboardingSkill": "./skills/check-business-identity/SKILL.md",
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "Initial release with branch comparison, evidence review and a retest worksheet."
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "aeo-inspector-tools",
+  "interface": {
+    "displayName": "AEO Inspector"
+  },
+  "plugins": [
+    {
+      "name": "aeo-inspector",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aeo-inspector"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
