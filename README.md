@@ -15,7 +15,7 @@ This plugin compares saved answers with facts you approve. It separates branch m
 In a recent Codex CLI with plugin support, run the following commands. Restart Codex after installation.
 
 ```sh
-codex plugin marketplace add dario933/aeo-inspector-identity@v1.1.0
+codex plugin marketplace add dario933/aeo-inspector-identity@v1.1.1
 codex plugin add aeo-inspector@aeo-inspector-tools
 ```
 
