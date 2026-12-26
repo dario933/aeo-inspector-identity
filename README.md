@@ -6,6 +6,8 @@ This skill compares answers you have already saved with facts you approve. It se
 
 [Try the fictional case](plugins/aeo-inspector/skills/check-business-identity/examples.md) · [Copy the brief](plugins/aeo-inspector/skills/check-business-identity/brief.md) · [Privacy](PRIVACY.md)
 
+[Facilitate a client review](workshop) with six editable Excalidraw cards and a printable worksheet.
+
 ## Install in Codex
 
 In a recent Codex CLI with plugin support, run the following commands. Restart Codex after installation.
